@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: aptipro-campus-platform
+    runtime: node
+    plan: starter
+    region: singapore
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "24"
+      - key: DATA_DIR
+        value: /var/data
+      - key: STAFF_PORTAL_KEY
+        generateValue: true
+      - key: SEED_PASSWORD
+        generateValue: true
+    disk:
+      name: aptipro-data
+      mountPath: /var/data
+      sizeGB: 1

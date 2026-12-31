@@ -1,0 +1,36 @@
+{
+  "name": "AptiPro – Campus Aptitude Platform",
+  "short_name": "AptiPro",
+  "description": "Learn. Practice. Test. Improve. Get Placed. Multi-college aptitude testing and placement prep platform.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f3f5fa",
+  "theme_color": "#2948c8",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Practice Mode",
+      "url": "/#/practice",
+      "description": "Start topic-wise aptitude practice"
+    },
+    {
+      "name": "Aptitude Tests",
+      "url": "/#/tests",
+      "description": "View assigned campus placement tests"
+    },
+    {
+      "name": "Leaderboards",
+      "url": "/#/leaderboards",
+      "description": "Check college & department rankings"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "aptipro",
+  "version": "1.0.0",
+  "description": "AptiPro - Multi-College Campus Aptitude Test & Placement Preparation Platform",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node src/seed.js --reset",
+    "test:security": "node scripts/security-test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pdfkit": "^0.17.1",
+    "xlsx": "^0.18.5"
+  },
+  "optionalDependencies": {
+    "pg": "^8.13.0"
+  }
+}
